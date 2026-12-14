@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "二阶和二十二阶均包括，二十三阶的计算另列。",
+      "clause": "source-claim",
+      "conclusion": "每行验证胜方并要求每个合格群恰有一个同构代表。",
+      "definitions": "乘法表给出单位和乘法，同构要求双射保单位及乘法。",
+      "dependencies": "群分类覆盖与有限博弈递归分开使用，胜负表不能单独推出完备性。",
+      "hypotheses": "一般输入须满足双侧单位元、结合律与双侧逆元条件。",
+      "nonvacuity": "逐张验证五十七张表的群公理，特别核对十八阶更正行。",
+      "quantifiers": "逐一量化固定表行，并量化阶数从二至二十二的任意有效群表。",
+      "scope_and_credit": "第四页定理一及第五页表一给出完整分类和胜方，未声称重新生成证书。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "93f4a4a9ad978db5dea43b329dbcda6d42687c68bc3813fa4138e2e6b0f0d84d",
+  "repository": "lean4human/L4H-20261214-125423-F299-GordonGameCensusThroughOrderTwentyTwo",
+  "reviewer_operation": "site-review-tkGulSRHWoQO-_vp0lpn_EUFtpK9rFSwHDS9nTvgpcQ",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "逐一量化固定表行，并量化阶数从二至二十二的任意有效群表。乘法表给出单位和乘法，同构要求双射保单位及乘法。一般输入须满足双侧单位元、结合律与双侧逆元条件。每行验证胜方并要求每个合格群恰有一个同构代表。二阶和二十二阶均包括，二十三阶的计算另列。逐张验证五十七张表的群公理，特别核对十八阶更正行。群分类覆盖与有限博弈递归分开使用，胜负表不能单独推出完备性。第四页定理一及第五页表一给出完整分类和胜方，未声称重新生成证书。",
+  "source_digest": "24540f902d06db3725c0299dc68168b69015a55aa4e786be2bd4135b1138a2ee",
+  "target_id": "proposition"
+}
