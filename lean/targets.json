@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "1deb827de53c1265120adbc2b70089313466348631f0d79de0e0d16681c633ab",
-      "source": {
-        "revision": "911c7675146a04740828f8d5029ca9d80ba8fb38",
-        "path": "README.md",
-        "sha256": "24540f902d06db3725c0299dc68168b69015a55aa4e786be2bd4135b1138a2ee",
-        "authors": [
-          "Tong Niu"
-        ],
-        "locator": "Page 4, Theorem 1 and Table 1 on page 5",
-        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026."
-      },
       "reading": {
         "en": {
           "statement": "Group isomorphism classes of orders from $2$ through $22$ are represented exactly once by the $57$ entries in Table 1. Under the stated rules each has exactly the White or Black winner listed in its row.",
@@ -35,7 +23,43 @@
           "title": "二十二阶以内群的 Gordon 游戏完整胜负表",
           "value": "冻结命题同时涵盖完整的同构范围及每行的博弈胜负。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Check the original order and inclusivity of each finite range. Terminal means the next player has no legal move.",
+        "correspondence": {
+          "conclusion": "Group isomorphism classes of orders from $2$ through $22$ are represented exactly once by the $57$ entries in Table 1. Under the stated rules each has exactly the White or Black winner listed in its row.",
+          "correspondence": "The frozen proposition includes the complete isomorphism scope and the game verdict in every row.",
+          "definitions": "Finite Cayley tables, explicit group axioms, table isomorphisms and the finite minimax recurrence.",
+          "hypotheses": "Use the finite group with the stated order or multiplication. In the Gordon game White starts at the identity. Both the new position and the step must be unused. A player who cannot move loses.",
+          "reviewer": "site-review-tkGulSRHWoQO-_vp0lpn_EUFtpK9rFSwHDS9nTvgpcQ",
+          "scope": "Page 4, Theorem 1 and Table 1 on page 5",
+          "source_statement": "Theorem 1"
+        },
+        "dependencies": "Lean and Mathlib finite sets, finite types and natural number arithmetic.",
+        "domains": "Finite groups represented by tables or explicit finite operations. Cyclic groups are additive residue groups.",
+        "evidence": {
+          "audit_sha256": "2aad773299136865015eb25ceb02e63c6ad0a5a2b926fe6e66acb9c22ef2111f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "93f4a4a9ad978db5dea43b329dbcda6d42687c68bc3813fa4138e2e6b0f0d84d"
+        },
+        "nonvacuity": "The concrete groups and game starts exist for each specified order. The prime conjecture includes every prime past five.",
+        "preparer": "site-publication-911c7675146a04740828f8d5029ca9d80ba8fb38",
+        "reviewer": "site-review-tkGulSRHWoQO-_vp0lpn_EUFtpK9rFSwHDS9nTvgpcQ",
+        "source_sha256": "24540f902d06db3725c0299dc68168b69015a55aa4e786be2bd4135b1138a2ee",
+        "target_digest": "1deb827de53c1265120adbc2b70089313466348631f0d79de0e0d16681c633ab"
+      },
+      "source": {
+        "authors": [
+          "Tong Niu"
+        ],
+        "locator": "Page 4, Theorem 1 and Table 1 on page 5",
+        "path": "README.md",
+        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026.",
+        "revision": "911c7675146a04740828f8d5029ca9d80ba8fb38",
+        "sha256": "24540f902d06db3725c0299dc68168b69015a55aa4e786be2bd4135b1138a2ee"
+      },
+      "state": "ready",
+      "target_digest": "1deb827de53c1265120adbc2b70089313466348631f0d79de0e0d16681c633ab"
     }
   }
 }
