@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-125423-F299-GordonGameCensusThroughOrderTwentyTwo",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "1deb827de53c1265120adbc2b70089313466348631f0d79de0e0d16681c633ab",
+      "source": {
+        "revision": "911c7675146a04740828f8d5029ca9d80ba8fb38",
+        "path": "README.md",
+        "sha256": "24540f902d06db3725c0299dc68168b69015a55aa4e786be2bd4135b1138a2ee",
+        "authors": [
+          "Tong Niu"
+        ],
+        "locator": "Page 4, Theorem 1 and Table 1 on page 5",
+        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "Group isomorphism classes of orders from $2$ through $22$ are represented exactly once by the $57$ entries in Table 1. Under the stated rules each has exactly the White or Black winner listed in its row.",
+          "title": "Complete Gordon game census through group order twenty-two",
+          "value": "The frozen proposition includes the complete isomorphism scope and the game verdict in every row."
+        },
+        "zh": {
+          "statement": "阶数从 $2$ 到 $22$ 的每个群同构类都在表一的 $57$ 行中恰好出现一次。按规定走法，各行所列的白方或黑方均是必胜方。",
+          "title": "二十二阶以内群的 Gordon 游戏完整胜负表",
+          "value": "冻结命题同时涵盖完整的同构范围及每行的博弈胜负。"
+        }
+      }
+    }
+  }
 }
